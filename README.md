@@ -1,16 +1,14 @@
-## Hi there 👋
+ ### Embedded Systems & Firmware Developer
 
-<!--
-**bhargavireddy904/bhargavireddy904** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Working with **STM32 (ARM Cortex-M0+)**, **Bare-Metal Embedded C**, and **FreeRTOS**, alongside hands-on PCB Gerber/CAM verification.
 
-Here are some ideas to get you started:
+#### Tech Stack
+- **Languages:** Embedded C, C, C++, Python
+- **Platforms & RTOS:** STM32C031C6, 8051, FreeRTOS
+- **Peripherals:** UART (interrupt + ring buffer), SPI, ADC, GPIO, Timers
+- **Tools:** STM32CubeIDE, Keil uVision, Git/GitHub, Linux, Wokwi
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Pinned Projects
+- **[`stm32c0-baremetal-uart-spi-driver`](https://github.com/bhargavireddy904/stm32c0-baremetal-uart-spi-driver)** — Register-level UART and SPI master drivers written without HAL on STM32C031.
+- **[`stm32-bms-fault-monitor`](https://github.com/bhargavireddy904/stm32-bms-fault-monitor)** — State-machine battery voltage/current/temperature monitor with latched fault cutoff on STM32 Nucleo-C031C6.
+- **[`stm32-freertos-fault-telemetry`](https://github.com/bhargavireddy904/stm32-freertos-fault-telemetry)** — Multi-task FreeRTOS sensor acquisition, threshold fault monitoring, and UART telemetry node.
